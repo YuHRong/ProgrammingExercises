@@ -1,0 +1,14 @@
+E:\CodeProject\Exercises\CS\Class\CExer1\CExer1\bin\Debug\net8.0\CExer1.exe
+E:\CodeProject\Exercises\CS\Class\CExer1\CExer1\bin\Debug\net8.0\CExer1.deps.json
+E:\CodeProject\Exercises\CS\Class\CExer1\CExer1\bin\Debug\net8.0\CExer1.runtimeconfig.json
+E:\CodeProject\Exercises\CS\Class\CExer1\CExer1\bin\Debug\net8.0\CExer1.dll
+E:\CodeProject\Exercises\CS\Class\CExer1\CExer1\bin\Debug\net8.0\CExer1.pdb
+E:\CodeProject\Exercises\CS\Class\CExer1\CExer1\obj\Debug\net8.0\CExer1.GeneratedMSBuildEditorConfig.editorconfig
+E:\CodeProject\Exercises\CS\Class\CExer1\CExer1\obj\Debug\net8.0\CExer1.AssemblyInfoInputs.cache
+E:\CodeProject\Exercises\CS\Class\CExer1\CExer1\obj\Debug\net8.0\CExer1.AssemblyInfo.cs
+E:\CodeProject\Exercises\CS\Class\CExer1\CExer1\obj\Debug\net8.0\CExer1.csproj.CoreCompileInputs.cache
+E:\CodeProject\Exercises\CS\Class\CExer1\CExer1\obj\Debug\net8.0\CExer1.dll
+E:\CodeProject\Exercises\CS\Class\CExer1\CExer1\obj\Debug\net8.0\refint\CExer1.dll
+E:\CodeProject\Exercises\CS\Class\CExer1\CExer1\obj\Debug\net8.0\CExer1.pdb
+E:\CodeProject\Exercises\CS\Class\CExer1\CExer1\obj\Debug\net8.0\CExer1.genruntimeconfig.cache
+E:\CodeProject\Exercises\CS\Class\CExer1\CExer1\obj\Debug\net8.0\ref\CExer1.dll

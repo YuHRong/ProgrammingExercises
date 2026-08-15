@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "MqcJ78bO/l4=",
+  "success": true,
+  "projectFilePath": "E:\\CodeProject\\Exercises\\CS\\Class\\CExer1\\CExer1\\CExer1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\hairong\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.25\\microsoft.netcore.app.ref.8.0.25.nupkg.sha512",
+    "C:\\Users\\hairong\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.25\\microsoft.windowsdesktop.app.ref.8.0.25.nupkg.sha512",
+    "C:\\Users\\hairong\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.25\\microsoft.aspnetcore.app.ref.8.0.25.nupkg.sha512",
+    "C:\\Users\\hairong\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.25\\microsoft.netcore.app.host.win-x64.8.0.25.nupkg.sha512"
+  ],
+  "logs": []
+}

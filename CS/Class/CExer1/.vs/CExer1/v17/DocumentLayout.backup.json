@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\CodeProject\\Exercises\\CS\\Class\\CExer1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{92245291-12E4-4760-A2B7-6600DE1FC7E7}|CExer1\\CExer1.csproj|e:\\codeproject\\exercises\\cs\\class\\cexer1\\cexer1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92245291-12E4-4760-A2B7-6600DE1FC7E7}|CExer1\\CExer1.csproj|solutionrelative:cexer1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92245291-12E4-4760-A2B7-6600DE1FC7E7}|CExer1\\CExer1.csproj|e:\\codeproject\\exercises\\cs\\class\\cexer1\\cexer1\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92245291-12E4-4760-A2B7-6600DE1FC7E7}|CExer1\\CExer1.csproj|solutionrelative:cexer1\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Person.cs",
+              "DocumentMoniker": "E:\\CodeProject\\Exercises\\CS\\Class\\CExer1\\CExer1\\Person.cs",
+              "RelativeDocumentMoniker": "CExer1\\Person.cs",
+              "ToolTip": "E:\\CodeProject\\Exercises\\CS\\Class\\CExer1\\CExer1\\Person.cs",
+              "RelativeToolTip": "CExer1\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T09:43:32.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\CodeProject\\Exercises\\CS\\Class\\CExer1\\CExer1\\Program.cs",
+              "RelativeDocumentMoniker": "CExer1\\Program.cs",
+              "ToolTip": "E:\\CodeProject\\Exercises\\CS\\Class\\CExer1\\CExer1\\Program.cs",
+              "RelativeToolTip": "CExer1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T09:42:39.078Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
